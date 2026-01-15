@@ -1,75 +1,176 @@
-Witch of mountain winds — Clean & Organic Eco-Cosmetics
-It is a sophisticated e-commerce landing page for a premium eco-cosmetics brand. This project showcases a modern approach to beauty retail, focusing on natural ingredients, sustainability, and a minimalist aesthetic. The website provides a seamless browsing experience for users looking for high-quality, ethical skincare solutions.
+# Witch of Mountain Winds — Clean & Organic Eco‑Cosmetics
 
-🔗 Live Demo
-Experience the live website: https://VvynnykV.github.io/eco-cosmetics/
+> **A premium, minimalist e‑commerce landing page showcasing natural, sustainable skincare.**
 
-🎨 Design Reference
-The UI/UX design was followed according to this Figma layout: https://www.figma.com/design/Fz588JKGuPS2Bk21De4KE5/Brand-of-eco-cosmetics-_FE-students?node-id=21779-631&t=pcKte59a21tA3CgS-0
+[Live Demo](https://VvynnykV.github.io/eco-cosmetics/) • [Design (Figma)](https://www.figma.com/design/Fz588JKGuPS2Bk21De4KE5/Brand-of-eco-cosmetics-_FE-students?node-id=21779-631&t=pcKte59a21tA3CgS-0)
 
-🛠 Technologies Used
-Core
-HTML5 – Semantic markup to ensure high accessibility and SEO-friendly structure.
+---
 
-CSS3 / SCSS – Advanced styling using SASS for modularity, variables, and mixins.
+## 🌿 Project Summary
 
-JavaScript (ES6+) – Client-side logic for interactivity and dynamic content.
+**Witch of Mountain Winds** is a sophisticated landing page for a premium eco‑cosmetics brand. The project emphasizes clean design, accessibility, and sustainable product messaging. It demonstrates a modern front‑end workflow (Parcel, SCSS, linting) and a focus on performance and cross‑browser compatibility.
 
-Build & Bundling
-Parcel (v2.12.0) – A modern, zero-config web application bundler for optimized assets and fast development.
+This repository contains the static front‑end code for the landing page, handcrafted UI components, and build scripts for local development and production deployment.
 
-Scripts – Professional development environment for automated building and deployment.
+---
 
-Gulp-based Boilerplate – Optimized workflow for high-performance frontend development.
+## 🔭 Live Preview
 
-Code Quality & Tooling
-ESLint – For maintaining clean, error-free JavaScript code.
+Open the live demo to explore the finished page:
 
-Stylelint (v16.7.0) – To enforce consistent SCSS standards and avoid CSS errors.
+* [https://VvynnykV.github.io/eco-cosmetics/](https://VvynnykV.github.io/eco-cosmetics/)
 
-LintHTML – Ensuring the validity and quality of the HTML structure.
+---
 
-Prettier – Automated code formatting for a consistent style across the project.
+## 🎨 Design Reference
 
-BEM Methodology – Block Element Modifier naming convention for scalable and reusable styles.
+The UI/UX is implemented according to the provided Figma layout:
 
-Deployment
-GitHub Pages – Automated CI/CD pipeline for instant project deployment.
+* Figma: [https://www.figma.com/design/Fz588JKGuPS2Bk21De4KE5/Brand-of-eco-cosmetics-_FE-students?node-id=21779-631&t=pcKte59a21tA3CgS-0](https://www.figma.com/design/Fz588JKGuPS2Bk21De4KE5/Brand-of-eco-cosmetics-_FE-students?node-id=21779-631&t=pcKte59a21tA3CgS-0)
 
-🚀 Features
-Responsive & Adaptive Layout: Perfectly tailored for all devices: Mobile (320px), Tablet (768px), and Desktop (1440px).
+---
 
-Modern Product Grid: A clean and elegant catalog displaying eco-friendly products like cleansers, toners, and serums.
+## 🛠️ Tech Stack
 
-Interactive Navigation: Includes a smooth-scroll experience and a functional mobile hamburger menu.
+**Core**
 
-Dynamic UI Components: * Custom-built sliders for featured collections.
+* HTML5 — semantic, accessible markup
+* CSS3 / SCSS — SASS modules, variables, and mixins
+* JavaScript (ES6+) — modular client‑side behavior
 
-Hover effects for product cards to enhance user engagement.
+**Build & Tooling**
 
-Optimized Performance: Assets are compressed and bundled via Parcel to ensure lightning-fast load speeds.
+* Parcel (v2.12.0) — bundling and asset optimization
+* Gulp-based boilerplate — development workflow (optional)
 
-Cross-Browser Support: Fully tested on the latest versions of Chrome, Firefox, Safari, and Edge.
+**Quality & Style**
 
-⚙️ Getting Started
+* ESLint — JavaScript linting
+* Stylelint (v16.7.0) — SCSS linting
+* LintHTML — HTML validation
+* Prettier — code formatting
+* BEM — CSS naming convention for maintainability
+
+**Deployment**
+
+* GitHub Pages — CI/CD for static hosting
+
+---
+
+## ⚡ Key Features
+
+* **Responsive & Adaptive Layout**: Mobile (320px) → Tablet (768px) → Desktop (1440px).
+* **Modern Product Grid**: Minimal and elegant catalog for cleansers, toners, serums, and more.
+* **Interactive Navigation**: Smooth scroll, sticky header, and hamburger menu for mobile.
+* **Custom UI Components**: Sliders, product cards with hover states, and lightweight modals.
+* **Performance Optimized**: Bundled and compressed assets; optimized images for fast loading.
+* **Cross‑Browser Tested**: Chrome, Firefox, Safari, Edge (latest versions).
+* **Accessibility Minded**: Semantic HTML, keyboard navigable menus, and visible focus states.
+
+---
+
+## 📁 Project Structure (example)
+
+```
+├─ public/                # Static assets, favicon, index.html
+├─ src/
+│  ├─ scss/               # SCSS partials, variables, mixins (BEM)
+│  ├─ js/                 # ES6 modules, components, utilities
+│  ├─ img/                # Optimized images and icons
+│  └─ index.html
+├─ .eslintrc.js
+├─ .stylelintrc
+├─ package.json
+└─ README.md
+```
+
+---
+
+## ⚙️ Getting Started
+
 Clone the repository:
 
-Bash
+```bash
+git clone https://github.com/VvynnykV/eco-cosmetics.git
+cd eco-cosmetics
+```
 
-git clone https://github.com/VvynnykV/project-name.git
-cd project-name
 Install dependencies:
 
-Bash
-
+```bash
 npm install
-Run the project locally:
+```
 
-Bash
+Run a local development server:
 
+```bash
 npm start
+```
+
 Build for production:
 
-Bash
-
+```bash
 npm run build
+```
+
+Deploy (GitHub Pages):
+
+```bash
+# example: if using gh-pages package or CI pipeline, follow your project setup
+npm run deploy
+```
+
+---
+
+## 🧰 Scripts (common)
+
+* `npm start` — start dev server with HMR
+* `npm run build` — build optimized production bundle
+* `npm run lint` — run linters (ESLint, Stylelint, HTML)
+* `npm run format` — run Prettier across the codebase
+* `npm run deploy` — deploy to GitHub Pages (configure as needed)
+
+> Adjust command names to match your `package.json`.
+
+---
+
+## 🔍 Code Quality & Conventions
+
+* Follow **BEM** for class naming and componentization.
+* Keep components small and reusable (separate styles per block).
+* Use `:focus-visible` and ARIA attributes to improve accessibility.
+* Run linters and formatters before opening PRs.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome. Suggested workflow:
+
+1. Fork the repo and create a feature branch: `git checkout -b feat/your-feature`
+2. Install dependencies and run linters locally
+3. Commit changes with clear messages
+4. Open a pull request describing the change and testing steps
+
+Please follow the established code style and keep commits atomic.
+
+---
+
+
+
+## ✉️ Contact & Author
+
+**Author:** VvynnykV
+
+* GitHub: [https://github.com/VvynnykV](https://github.com/VvynnykV)
+* Live demo: [https://VvynnykV.github.io/eco-cosmetics/](https://VvynnykV.github.io/eco-cosmetics/)
+
+---
+
+## Acknowledgements
+
+* Design and branding inspiration from the provided Figma file.
+* Parcel, SASS, and the open source tooling that made this project possible.
+
+---
+
