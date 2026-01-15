@@ -1,0 +1,2 @@
+var c=document.querySelectorAll(".shop__tab"),t=document.querySelectorAll(".shop__product-carts");c.forEach(function(o,s){o.addEventListener("click",function(){c.forEach(function(c){c.classList.remove("shop__tab--active")}),o.classList.add("shop__tab--active"),t.forEach(function(c){c.classList.remove("shop__product-carts--active")}),t[s].classList.add("shop__product-carts--active")})});
+//# sourceMappingURL=index.1ac2f8a9.js.map
