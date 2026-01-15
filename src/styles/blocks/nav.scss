@@ -1,0 +1,105 @@
+.nav {
+  &--header {
+    display: none;
+
+    @include onDesktop {
+      display: block;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+    row-gap: 30px;
+
+    @include onTablet {
+      row-gap: 50px;
+    }
+
+    &--header {
+      flex-direction: row;
+
+      column-gap: 40px;
+    }
+
+    &--footer {
+      row-gap: 10px;
+
+      @include onTablet {
+        row-gap: 15px;
+      }
+
+      @include onDesktop {
+        flex-direction: row;
+
+        column-gap: 40px;
+      }
+    }
+  }
+
+  &__link {
+    display: block;
+    padding-bottom: 10px;
+
+    color: $main-bg-color;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 130%;
+    text-align: center;
+    text-decoration: none;
+
+    border-bottom: 1px solid #828282;
+
+    @include onHover {
+      color: rgb(151, 151, 117);
+
+      border-bottom: 1px dashed rgb(151, 151, 117);
+    }
+
+    &--header {
+      padding: 0;
+
+      color: $green-color;
+      font-weight: 500;
+      line-height: 1.5;
+      text-transform: capitalize;
+
+      border-bottom: 1px dashed transparent;
+
+      @include onHover {
+        border-bottom-color: $green-color;
+      }
+    }
+
+    &--footer {
+      padding: 0;
+
+      font-weight: 500;
+      line-height: 1.5;
+      text-align: left;
+      text-transform: capitalize;
+
+      border-bottom: none;
+
+      @include onHover {
+        color: $green-color;
+
+        border-bottom: none;
+      }
+
+      @include onTablet {
+        font-weight: 400;
+        font-size: 14px;
+      }
+
+      @include onDesktop {
+        font-weight: 500;
+        font-size: 18px;
+      }
+    }
+  }
+}

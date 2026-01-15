@@ -1,0 +1,22 @@
+.button-top {
+  position: fixed;
+  right: 2%;
+  bottom: 5%;
+
+  display: none;
+  width: 0;
+  height: 0;
+
+  border-right: 25px solid transparent;
+  border-bottom: 60px solid #344f104a;
+  border-left: 25px solid transparent;
+  cursor: pointer;
+
+  @include onDesktop {
+    display: block;
+  }
+
+  @include onHover {
+    transform: translateY(-20%);
+  }
+}

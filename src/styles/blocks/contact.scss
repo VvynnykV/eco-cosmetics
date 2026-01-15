@@ -1,0 +1,136 @@
+.contact {
+  &__content {
+    @include grid;
+  }
+
+  &__text-wrapper {
+    grid-column: 1/-1;
+
+    @include onTablet {
+      grid-column: span 3;
+    }
+
+    @include onDesktop {
+      grid-column: 2 / 6;
+    }
+  }
+
+  &__title {
+    margin: 0 0 10px;
+
+    @include onDesktop {
+      margin: 0 0 30px;
+    }
+  }
+
+  &__text {
+    margin: 0 0 30px;
+
+    @include onTablet {
+      margin: 0 0 20px;
+
+      font-size: 16px;
+    }
+
+    @include onDesktop {
+      margin: 0 0 40px;
+    }
+  }
+
+  &__form-field {
+    width: 100%;
+    margin-bottom: 25px;
+    padding: 0 0 5px;
+
+    color: #828282;
+    font-family: inherit;
+    text-transform: capitalize;
+
+    background-color: inherit;
+    border: none;
+    border-bottom: 1px solid #bdbdbd;
+    outline: none;
+
+    // WHAT ANOTHER OPTION?
+    box-shadow: inset 0 0 0 1000px #e4dfd3 !important;
+
+    @include onTablet {
+      font-weight: 500;
+    }
+
+    @include onDesktop {
+      margin-bottom: 30px;
+      padding: 0 0 10px;
+
+      font-size: 18px;
+    }
+
+    // &:autofill,
+    // &:autofill:hover,
+    // &:autofill:focus,
+    // &:autofill:active{
+    //     transition: all 0s 50000s;
+    // }
+
+    &--message {
+
+      height: 20px;
+      margin-bottom: 30px;
+      padding-top: 20px;
+
+      resize: none;// what another option?
+
+      @include onDesktop {
+        height: 27px;
+        margin-bottom: 50px;
+        padding-top: 30px;
+      }
+
+      // what another option?
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    &:focus {
+      border-bottom-color: $main-text-color;
+    }
+
+    &:valid {
+      color: $green-color;
+
+      border-bottom-color: $green-color;
+      -webkit-text-fill-color: $green-color;// what another option?
+    }
+
+    &:not(:focus):not(:placeholder-shown):invalid {
+      color: #eb5757;
+
+      border-bottom-color: #eb5757;
+    }
+  }
+
+  &__photo-wrapper {
+    position: relative;
+
+    display: none;
+
+    @include onTablet {
+      display: block;
+      grid-column: span 3;
+    }
+
+    @include onDesktop {
+      grid-column: -1 / -7;
+    }
+  }
+
+  &__photo {
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}

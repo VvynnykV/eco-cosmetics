@@ -1,0 +1,87 @@
+.icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+
+  text-decoration: none;
+
+  @include onHover {
+    transform: scale(1.2);
+  }
+
+  &--menu {
+    background-image: url(../images/icons/menu.svg);
+    @include onDesktop {
+      display: none;
+    }
+  }
+
+  &--logo {
+    background-image: url(../images/icons/logo.svg);
+    @include onDesktop {
+      width: 50px;
+      height: 50px;
+
+      background: url(../images/icons/logo-desktop.svg);
+
+      // what another option?
+
+      // &::after {
+      //   content: 'witch of mountain winds';
+      //   position: relative;
+      //   top: 50%;
+      //   left: 100%;
+      //   display: block;
+      //   transform: translateY(-50%);
+      //   padding-left: 12px;
+      //   width: max-content;
+      //   color: $green-color;
+      //   line-height: 130%;
+      //   letter-spacing: 0.7px;
+      //   text-transform: uppercase;
+      // }
+    }
+  }
+
+  &--logo-name {
+    display: none;
+
+    @include onHover {
+      transform: scale(0.95);
+    }
+
+    @include onDesktop {
+      display: block;
+      width: 208px;
+      height: 18px;
+
+      background: url(../images/icons/logo-name.svg) center/contain no-repeat;
+    }
+  }
+
+  &--shop {
+    background: url(../images/icons/shop.svg) center/cover;
+    @include onDesktop {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  &--close {
+    background: url(../images/icons/close.svg) no-repeat center;
+  }
+
+  &--facebook {
+    width: 20px;
+    height: 20px;
+
+    background: url(../images/icons/facebook.svg);
+  }
+
+  &--instagram {
+    width: 20px;
+    height: 20px;
+
+    background: url(../images/icons/instagram.svg);
+  }
+}

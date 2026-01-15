@@ -1,0 +1,112 @@
+.tooth-powder {
+  overflow: hidden;
+
+  &__content {
+    @include grid;
+    position: relative;
+  }
+
+  &__title {
+    grid-column: 1/-1;
+    margin: 0 0 20px;
+
+    @include onTablet {
+
+      grid-row: 1;
+      grid-column: 1/4;
+
+      margin: 0;// WHAT ANOTHER OPTION?
+    }
+
+    @include onDesktop {
+      grid-column: 2/6;
+    }
+  }
+
+  &__jar {
+    display: flex;
+    grid-column: 1/-1;
+    margin-bottom: 30px;
+
+    column-gap: 10px;
+
+    @include onTablet {
+      grid-column: 4/-1;
+      margin-bottom: 0;
+      margin-left: -150px;
+
+      column-gap: 20px;
+    }
+
+    @include onDesktop {
+      grid-column: -1/-8;
+      margin: 0;
+    }
+  }
+
+  &__ingredients {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: end;
+    justify-content: space-evenly;
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+  }
+
+  &__ingredient {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    font-size: 16px;
+    text-wrap: nowrap;
+    column-gap: 20px;
+
+    &::after {
+      width: 35px;
+      height: 1px;
+
+      background-color: $main-text-color;
+
+      content: "";
+
+      @include onTablet {
+        width: 80px;
+      }
+    }
+
+    &::before {
+      position: absolute;
+      right: 0;
+
+      width: 5px;
+      height: 5px;
+
+      background-color: $main-text-color;
+      border-radius: 50%;
+
+      content: "";
+    }
+  }
+
+  &__link {
+    grid-column: 1/-1;
+
+    @include onTablet {
+      grid-row: 1;
+      grid-column: 1/2;
+      align-self: end;
+      // is it better option?
+      // position: absolute;
+      // bottom: 0;
+    }
+
+    @include onDesktop {
+      grid-column: 2/4;
+    }
+  }
+}
